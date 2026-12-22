@@ -24,7 +24,9 @@
 - [CV (PDF)](https://www.ghaithakkad.com/Ghaith_Akkad_CV.pdf)
 - [Portfolio](https://www.ghaithakkad.com/portfolio.html)
 - [Case study: Customer Care AI chatbots](https://www.ghaithakkad.com/case-ai-chatbot.html)
+- [Case study: Enterprise knowledge AI — smart search and GenAI assistant](https://www.ghaithakkad.com/case-genai.html)
 - [Case study: Biometric authentication ecosystem](https://www.ghaithakkad.com/case-biometrics.html)
+- [Case study: Etisalat AI showcase at GITEX](https://www.ghaithakkad.com/case-gitex.html)
 
 ## Contact
 
