@@ -1,0 +1,32 @@
+# Ghaith Akkad
+
+> AI Solution Design & Product Leader based in Dubai, UAE. 20 years in digital product delivery and 7 years in enterprise AI at Etisalat (formerly e& UAE), currently Manager, AI Solution Design & Architects. ISO/IEC 42001:2023 Lead Implementer.
+
+## Summary
+
+- Leads solution design, multi-year roadmaps, governance and delivery for an enterprise AI portfolio reaching 3M+ digital users.
+- Areas: Generative AI, conversational AI (chat, WhatsApp, IVR), computer vision, biometric security, Responsible AI.
+- Results: 65% lower average handling time, 40% lower manual ticket volume, 500K+ monthly AI interactions.
+- Built a biometric ecosystem (voice, face, fingerprint): face recognition in 40 retail stores and 2 fully autonomous stores, serving 2M+ customers.
+- Leads Etisalat's AI showcase at GITEX Technology Week: 12 live AI use cases in 2026.
+- Negotiates and manages vendor contracts (Nuance, Microsoft Azure, OpenAI) for multi-million-dirham programmes.
+- Languages: Arabic (native), English (fluent). UAE Golden Visa. Open to relocation.
+
+## Career
+
+- Etisalat (formerly e& UAE), Dubai, 2017 to present: Manager, AI Solution Design & Architects (2026 to present); AI Cognitive Solutions Manager (2023 to 2026); UX Design Manager (2017 to 2023), leading AI and biometric programmes from 2019.
+- Advance Digital Media, Abu Dhabi, 2015 to 2017: Lead Product Designer & Strategist.
+- Picasso Interactive, Abu Dhabi, 2011 to 2015: UI/UX Design Lead.
+
+## Pages
+
+- [Home and full experience](https://www.ghaithakkad.com/)
+- [CV (PDF)](https://www.ghaithakkad.com/Ghaith_Akkad_CV.pdf)
+- [Portfolio](https://www.ghaithakkad.com/portfolio.html)
+- [Case study: Customer Care AI chatbots](https://www.ghaithakkad.com/case-ai-chatbot.html)
+- [Case study: Biometric authentication ecosystem](https://www.ghaithakkad.com/case-biometrics.html)
+
+## Contact
+
+- LinkedIn: https://www.linkedin.com/in/ghaithakkad/
+- Email: ghaith.akkad@gmail.com
